@@ -34,6 +34,7 @@
     "agent2": { "base": "build-mysql", "rhel": true },
     "java-gateway": { "base": "build-mysql", "rhel": true },
     "proxy-mysql": { "base": "build-mysql", "rhel": true },
+    "proxy-pgsql": { "base": "build-pgsql", "rhel": true },
     "proxy-sqlite3": { "base": "build-sqlite3", "rhel": true },
     "server-mysql": { "base": "build-mysql", "rhel": true },
     "server-pgsql": { "base": "build-pgsql", "rhel": true },
